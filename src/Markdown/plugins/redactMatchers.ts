@@ -39,10 +39,21 @@ export const bitcoinMatcher: RedactMatcher = {
 };
 
 /**
+ * Matcher for Nano (XNO) addresses.
+ * Matches nano_ (or legacy xrb_) followed by 60 characters of Nano's base32
+ * alphabet, the first being 1 or 3.
+ */
+export const nanoMatcher: RedactMatcher = {
+  name: 'Nano',
+  pattern: /\b(?:nano|xrb)_[13][13456789abcdefghijkmnopqrstuwxyz]{59}\b/g
+};
+
+/**
  * Common redaction matchers for sensitive data.
  */
 export const commonRedactMatchers: RedactMatcher[] = [
   ssnMatcher,
   creditCardMatcher,
-  bitcoinMatcher
+  bitcoinMatcher,
+  nanoMatcher
 ];
