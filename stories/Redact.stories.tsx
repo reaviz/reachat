@@ -27,6 +27,7 @@ Please help me with the following sensitive data:
 - My SSN is 123-45-6789
 - Credit card: 4532-1234-5678-9010
 - Bitcoin address: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+- Nano address: nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 
 Can you help me process this information?`;
 
@@ -36,6 +37,7 @@ I can see you've provided:
 - SSN: 123-45-6789
 - Credit Card: 4532-1234-5678-9010
 - Bitcoin: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+- Nano: nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 
 **Note:** All sensitive information has been automatically redacted in the UI for your security.`;
 
